@@ -1,0 +1,1 @@
+Đặt ảnh vào images/img1.jpg, img2.jpg, img3.jpg rồi mở index.html
